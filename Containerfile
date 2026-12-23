@@ -3,4 +3,4 @@
 #   * to get Dependabot to notify about nginx image updates
 
 # This is docker.io/library/nginx:1.29.4-alpine3.23-slim
-FROM docker.io/library/nginx@sha256:fc0cff8d49db19250104d2fba8bd1ee3fc2a09ed8163de582804e5d137df7821
+FROM docker.io/library/nginx@sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
